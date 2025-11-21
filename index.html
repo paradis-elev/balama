@@ -13,16 +13,47 @@
             color: #333;
         }
 
+        /* NAVIGATION BAR */
+        nav {
+            background: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4c6ef5;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #ff66c4;
+        }
+
         header {
             background: linear-gradient(90deg, #4c6ef5, #ff66c4);
-            padding: 20px;
+            padding: 40px 20px;
             text-align: center;
             color: white;
         }
 
         header h1 {
             margin: 0;
-            font-size: 2.5rem;
+            font-size: 2.8rem;
         }
 
         .container {
@@ -43,11 +74,12 @@
             border-radius: 10px;
             overflow: hidden;
             box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-            transition: transform 0.2s;
+            transition: transform 0.2s, box-shadow 0.2s;
         }
 
         .product-card:hover {
             transform: translateY(-6px);
+            box-shadow: 0 8px 22px rgba(255, 102, 196, 0.3);
         }
 
         .product-card img {
@@ -63,10 +95,6 @@
         .product-info h3 {
             margin-top: 0;
             color: #4c6ef5;
-        }
-
-        .product-info p {
-            margin: 5px 0 15px;
         }
 
         .btn {
@@ -95,6 +123,16 @@
 </head>
 <body>
 
+<!-- NAVIGATION BAR -->
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">Celebrities</a></li>
+        <li><a href="#">Login</a></li>
+    </ul>
+</nav>
+
 <header>
     <h1>CelebCloset</h1>
     <p>Shop authentic outfits worn by world-famous celebrities</p>
@@ -105,9 +143,9 @@
 
     <div class="product-grid">
 
-        <!-- Product 1 -->
+        <!-- PRODUCT 1 -->
         <div class="product-card">
-            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+1" alt="Outfit 1">
+            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=800&q=80" alt="Pink Jacket">
             <div class="product-info">
                 <h3>Taylor Swift – Pink Tour Jacket</h3>
                 <p>$1,250</p>
@@ -115,9 +153,9 @@
             </div>
         </div>
 
-        <!-- Product 2 -->
+        <!-- PRODUCT 2 -->
         <div class="product-card">
-            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+2" alt="Outfit 2">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80" alt="Blue Vest">
             <div class="product-info">
                 <h3>Harry Styles – Vintage Blue Vest</h3>
                 <p>$980</p>
@@ -125,9 +163,9 @@
             </div>
         </div>
 
-        <!-- Product 3 -->
+        <!-- PRODUCT 3 -->
         <div class="product-card">
-            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+3" alt="Outfit 3">
+            <img src="https://images.unsplash.com/photo-1517263904808-5dc91e3e7044?auto=format&fit=crop&w=800&q=80" alt="Gold Dress">
             <div class="product-info">
                 <h3>Beyoncé – Gold Evening Dress</h3>
                 <p>$3,450</p>
@@ -135,9 +173,9 @@
             </div>
         </div>
 
-        <!-- Product 4 -->
+        <!-- PRODUCT 4 -->
         <div class="product-card">
-            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+4" alt="Outfit 4">
+            <img src="https://images.unsplash.com/photo-1520975918318-3a2c41f33f6f?auto=format&fit=crop&w=800&q=80" alt="Red Gown">
             <div class="product-info">
                 <h3>Zendaya – Red Carpet Gown</h3>
                 <p>$4,890</p>
