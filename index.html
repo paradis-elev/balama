@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CelebCloset – Celebrity Clothing Marketplace</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8e7ff;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #4c6ef5, #ff66c4);
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px 0;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            transition: transform 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-info h3 {
+            margin-top: 0;
+            color: #4c6ef5;
+        }
+
+        .product-info p {
+            margin: 5px 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 14px;
+            background: #ff66c4;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: #e055ac;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #4c6ef5;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CelebCloset</h1>
+    <p>Shop authentic outfits worn by world-famous celebrities</p>
+</header>
+
+<div class="container">
+    <h2 style="color:#4c6ef5; text-align:center;">Featured Celebrity Outfits</h2>
+
+    <div class="product-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+1" alt="Outfit 1">
+            <div class="product-info">
+                <h3>Taylor Swift – Pink Tour Jacket</h3>
+                <p>$1,250</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+2" alt="Outfit 2">
+            <div class="product-info">
+                <h3>Harry Styles – Vintage Blue Vest</h3>
+                <p>$980</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+3" alt="Outfit 3">
+            <div class="product-info">
+                <h3>Beyoncé – Gold Evening Dress</h3>
+                <p>$3,450</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x320.png?text=Celebrity+Outfit+4" alt="Outfit 4">
+            <div class="product-info">
+                <h3>Zendaya – Red Carpet Gown</h3>
+                <p>$4,890</p>
+                <a href="#" class="btn">Buy Now</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 CelebCloset – All rights reserved.
+</footer>
+
+</body>
+</html>
